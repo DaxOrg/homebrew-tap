@@ -1,6 +1,6 @@
 cask "dax" do
-  version "4.0.0"
-  sha256 "eed24f70d5487fb25e93cf70a2f2f81581a2f32477a60c6e58375d5f079240c5"
+  version "4.0.1"
+  sha256 "15f0c425317fb65365e51fbce4a6814bb312cc3cbf17a8737f343d754f3561e4"
 
   url "https://github.com/DaxOrg/public.macos.getdax.app/releases/download/v#{version}/Dax.dmg"
   name "Dax"
